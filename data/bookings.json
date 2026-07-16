@@ -1,0 +1,490 @@
+[
+  {
+    "id": "20000001-0000-4000-8000-000000000001",
+    "userEmail": "customer@travel.com",
+    "customerEmail": "customer@travel.com",
+    "state": "BOOKED",
+    "tourId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "tourType": "RESORT",
+    "name": "Garden Resort & Spa",
+    "destination": "Punta Cana, Dominican Republic",
+    "tourImageUrl": "https://picsum.photos/seed/garden-resort-cover/1200/800",
+    "freeCancellation": "2026-07-28",
+    "freeCancellationDate": "2026-07-28T00:00:00.000Z",
+    "tourEndDate": "2026-08-14",
+    "tourDetails": {
+      "date": "2026-08-07",
+      "duration": "7 days",
+      "mealPlan": "AI",
+      "guests": {
+        "adults": 3,
+        "children": 1
+      },
+      "personalDetails": [
+        {
+          "firstName": "John",
+          "lastName": "Doe"
+        }
+      ],
+      "totalPrice": 1820,
+      "currency": "USD",
+      "documents": 2
+    },
+    "travelAgent": {
+      "name": "Sarah Jenkins",
+      "email": "agent@travel.com",
+      "phone": "+1 555-0100",
+      "messenger": "https://m.me/travelagency-sarah"
+    },
+    "canceledBy": null,
+    "cancelReason": null,
+    "createdAt": "2026-06-20T10:00:00.000Z"
+  },
+  {
+    "id": "20000002-0000-4000-8000-000000000002",
+    "userEmail": "customer@travel.com",
+    "customerEmail": "customer@travel.com",
+    "state": "CANCELED",
+    "tourId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+    "tourType": "RESORT",
+    "name": "Cancun Beach Escape",
+    "destination": "Cancun, Mexico",
+    "tourImageUrl": "https://picsum.photos/seed/cancun-beach-cover/1200/800",
+    "freeCancellation": "2026-07-16",
+    "freeCancellationDate": "2026-07-16T00:00:00.000Z",
+    "tourEndDate": "2026-08-02",
+    "tourDetails": {
+      "date": "2026-07-26",
+      "duration": "7 days",
+      "mealPlan": "BB",
+      "guests": {
+        "adults": 3,
+        "children": 0
+      },
+      "personalDetails": [
+        {
+          "firstName": "John",
+          "lastName": "Doe"
+        }
+      ],
+      "totalPrice": 950,
+      "currency": "USD",
+      "documents": 0
+    },
+    "travelAgent": {
+      "name": "Sarah Jenkins",
+      "email": "agent@travel.com",
+      "phone": "+1 555-0100",
+      "messenger": "https://m.me/travelagency-sarah"
+    },
+    "canceledBy": "customer@travel.com",
+    "cancelReason": null,
+    "createdAt": "2026-06-22T10:00:00.000Z"
+  },
+  {
+    "id": "20000003-0000-4000-8000-000000000003",
+    "userEmail": "customer@travel.com",
+    "customerEmail": "customer@travel.com",
+    "state": "BOOKED",
+    "tourId": "d4e5f6a7-b8c9-0123-defa-234567890123",
+    "tourType": "CRUISE",
+    "name": "Caribbean Sea Cruise",
+    "destination": "Caribbean Sea",
+    "tourImageUrl": "https://picsum.photos/seed/caribbean-cruise-cover/1200/800",
+    "freeCancellation": "2026-07-31",
+    "freeCancellationDate": "2026-07-31T00:00:00.000Z",
+    "tourEndDate": "2026-08-17",
+    "tourDetails": {
+      "date": "2026-08-10",
+      "duration": "7 days",
+      "mealPlan": "AI",
+      "guests": {
+        "adults": 1,
+        "children": 0
+      },
+      "personalDetails": [
+        {
+          "firstName": "John",
+          "lastName": "Doe"
+        }
+      ],
+      "totalPrice": 2345,
+      "currency": "USD",
+      "documents": 0
+    },
+    "travelAgent": {
+      "name": "Sarah Jenkins",
+      "email": "agent@travel.com",
+      "phone": "+1 555-0100",
+      "messenger": "https://m.me/travelagency-sarah"
+    },
+    "canceledBy": null,
+    "cancelReason": null,
+    "createdAt": "2026-05-20T10:00:00.000Z"
+  },
+  {
+    "id": "20000004-0000-4000-8000-000000000004",
+    "userEmail": "customer@travel.com",
+    "customerEmail": "customer@travel.com",
+    "state": "CONFIRMED",
+    "tourId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "tourType": "RESORT",
+    "name": "Garden Resort & Spa",
+    "destination": "Punta Cana, Dominican Republic",
+    "tourImageUrl": "https://picsum.photos/seed/garden-resort-cover/1200/800",
+    "freeCancellation": "2026-05-22",
+    "tourEndDate": "2026-06-08",
+    "tourDetails": {
+      "date": "2026-06-01",
+      "duration": "7 days",
+      "mealPlan": "HB",
+      "guests": {
+        "adults": 2,
+        "children": 0
+      },
+      "personalDetails": [
+        {
+          "firstName": "John",
+          "lastName": "Doe"
+        },
+        {
+          "firstName": "Jane",
+          "lastName": "Doe"
+        }
+      ],
+      "totalPrice": 3150,
+      "currency": "USD",
+      "documents": 0
+    },
+    "travelAgent": {
+      "name": "Sarah Jenkins",
+      "email": "agent@travel.com",
+      "phone": "+1 555-0100",
+      "messenger": "https://m.me/travelagency-sarah"
+    },
+    "canceledBy": null,
+    "cancelReason": null,
+    "createdAt": "2026-05-10T10:00:00.000Z"
+  },
+  {
+    "id": "20000005-0000-4000-8000-000000000005",
+    "userEmail": "customer@travel.com",
+    "customerEmail": "customer@travel.com",
+    "state": "CONFIRMED",
+    "tourId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "tourType": "RESORT",
+    "name": "Garden Resort & Spa",
+    "destination": "Punta Cana, Dominican Republic",
+    "tourImageUrl": "https://picsum.photos/seed/garden-resort-cover/1200/800",
+    "freeCancellation": "2026-06-30",
+    "freeCancellationDate": "2026-06-30T00:00:00.000Z",
+    "tourEndDate": "2026-07-25",
+    "tourDetails": {
+      "date": "2026-07-10",
+      "duration": "7 days",
+      "mealPlan": "AI",
+      "guests": {
+        "adults": 1,
+        "children": 0
+      },
+      "personalDetails": [
+        {
+          "firstName": "John",
+          "lastName": "Doe"
+        }
+      ],
+      "totalPrice": 1820,
+      "currency": "USD",
+      "documents": 0
+    },
+    "travelAgent": {
+      "name": "Sarah Jenkins",
+      "email": "agent@travel.com",
+      "phone": "+1 555-0100",
+      "messenger": "https://m.me/travelagency-sarah"
+    },
+    "canceledBy": null,
+    "cancelReason": null,
+    "createdAt": "2026-06-05T09:00:00.000Z"
+  },
+  {
+    "id": "20000006-0000-4000-8000-000000000006",
+    "userEmail": "customer@travel.com",
+    "customerEmail": "customer@travel.com",
+    "state": "STARTED",
+    "tourId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+    "tourType": "RESORT",
+    "name": "Cancun Beach Escape",
+    "destination": "Cancun, Mexico",
+    "tourImageUrl": "https://picsum.photos/seed/cancun-beach-cover/1200/800",
+    "freeCancellation": "2026-06-23",
+    "tourEndDate": "2026-07-18",
+    "tourDetails": {
+      "date": "2026-07-05",
+      "duration": "7 days",
+      "mealPlan": "HB",
+      "guests": {
+        "adults": 1,
+        "children": 0
+      },
+      "personalDetails": [
+        {
+          "firstName": "John",
+          "lastName": "Doe"
+        }
+      ],
+      "totalPrice": 1090,
+      "currency": "USD",
+      "documents": 0
+    },
+    "travelAgent": {
+      "name": "Sarah Jenkins",
+      "email": "agent@travel.com",
+      "phone": "+1 555-0100",
+      "messenger": "https://m.me/travelagency-sarah"
+    },
+    "canceledBy": null,
+    "cancelReason": null,
+    "createdAt": "2026-06-08T09:00:00.000Z"
+  },
+  {
+    "id": "20000007-0000-4000-8000-000000000007",
+    "userEmail": "customer@travel.com",
+    "customerEmail": "customer@travel.com",
+    "state": "FINISHED",
+    "tourId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+    "tourType": "HIKE",
+    "name": "Dolomites: 7-Day Guided Hike",
+    "destination": "Dolomites Mountains, Italy",
+    "tourImageUrl": "https://picsum.photos/seed/dolomites-hike-cover/1200/800",
+    "freeCancellation": "2026-05-01",
+    "tourEndDate": "2026-05-22",
+    "tourDetails": {
+      "date": "2026-05-15",
+      "duration": "7 days",
+      "mealPlan": "HB",
+      "guests": {
+        "adults": 1,
+        "children": 0
+      },
+      "personalDetails": [
+        {
+          "firstName": "John",
+          "lastName": "Doe"
+        }
+      ],
+      "totalPrice": 1650,
+      "currency": "USD",
+      "documents": 0
+    },
+    "travelAgent": {
+      "name": "Marco Rossi",
+      "email": "agent2@travel.com",
+      "phone": "+39 555-0200",
+      "messenger": "https://m.me/travelagency-marco"
+    },
+    "canceledBy": null,
+    "cancelReason": null,
+    "createdAt": "2026-04-20T09:00:00.000Z"
+  },
+  {
+    "id": "20000008-0000-4000-8000-000000000008",
+    "userEmail": "customer@travel.com",
+    "customerEmail": "customer@travel.com",
+    "state": "FINISHED",
+    "tourId": "d4e5f6a7-b8c9-0123-defa-234567890123",
+    "tourType": "CRUISE",
+    "name": "Caribbean Sea Cruise",
+    "destination": "Caribbean Sea",
+    "tourImageUrl": "https://picsum.photos/seed/caribbean-cruise-cover/1200/800",
+    "freeCancellation": "2026-05-10",
+    "tourEndDate": "2026-05-27",
+    "tourDetails": {
+      "date": "2026-05-20",
+      "duration": "7 days",
+      "mealPlan": "AI",
+      "guests": {
+        "adults": 1,
+        "children": 0
+      },
+      "personalDetails": [
+        {
+          "firstName": "John",
+          "lastName": "Doe"
+        }
+      ],
+      "totalPrice": 2345,
+      "currency": "USD",
+      "documents": 0
+    },
+    "travelAgent": {
+      "name": "Sarah Jenkins",
+      "email": "agent@travel.com",
+      "phone": "+1 555-0100",
+      "messenger": "https://m.me/travelagency-sarah"
+    },
+    "canceledBy": null,
+    "cancelReason": null,
+    "createdAt": "2026-04-25T09:00:00.000Z"
+  },
+  {
+    "id": "20000009-0000-4000-8000-000000000009",
+    "userEmail": "customer@travel.com",
+    "customerEmail": "customer@travel.com",
+    "state": "CANCELED",
+    "tourId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "tourType": "RESORT",
+    "name": "Garden Resort & Spa",
+    "destination": "Punta Cana, Dominican Republic",
+    "tourImageUrl": "https://picsum.photos/seed/garden-resort-cover/1200/800",
+    "freeCancellation": "2026-04-10",
+    "tourEndDate": "2026-04-27",
+    "tourDetails": {
+      "date": "2026-04-20",
+      "duration": "7 days",
+      "mealPlan": "AI",
+      "guests": {
+        "adults": 1,
+        "children": 0
+      },
+      "personalDetails": [
+        {
+          "firstName": "John",
+          "lastName": "Doe"
+        }
+      ],
+      "totalPrice": 1820,
+      "currency": "USD",
+      "documents": 0
+    },
+    "travelAgent": {
+      "name": "Sarah Jenkins",
+      "email": "agent@travel.com",
+      "phone": "+1 555-0100",
+      "messenger": "https://m.me/travelagency-sarah"
+    },
+    "canceledBy": "Customer",
+    "cancelReason": null,
+    "createdAt": "2026-03-15T09:00:00.000Z"
+  },
+  {
+    "id": "20000010-0000-4000-8000-000000000010",
+    "userEmail": "customer@travel.com",
+    "customerEmail": "customer@travel.com",
+    "state": "CANCELED",
+    "tourId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+    "tourType": "RESORT",
+    "name": "Cancun Beach Escape",
+    "destination": "Cancun, Mexico",
+    "tourImageUrl": "https://picsum.photos/seed/cancun-beach-cover/1200/800",
+    "freeCancellation": "2026-04-05",
+    "tourEndDate": "2026-04-22",
+    "tourDetails": {
+      "date": "2026-04-15",
+      "duration": "7 days",
+      "mealPlan": "BB",
+      "guests": {
+        "adults": 1,
+        "children": 0
+      },
+      "personalDetails": [
+        {
+          "firstName": "John",
+          "lastName": "Doe"
+        }
+      ],
+      "totalPrice": 950,
+      "currency": "USD",
+      "documents": 0
+    },
+    "travelAgent": {
+      "name": "Sarah Jenkins",
+      "email": "agent@travel.com",
+      "phone": "+1 555-0100",
+      "messenger": "https://m.me/travelagency-sarah"
+    },
+    "canceledBy": "Travel Agent",
+    "cancelReason": "HOTEL_EMERGENCY",
+    "createdAt": "2026-03-20T09:00:00.000Z"
+  },
+  {
+    "id": "20000011-0000-4000-8000-000000000011",
+    "userEmail": "customer2@travel.com",
+    "customerEmail": "customer2@travel.com",
+    "state": "STARTED",
+    "tourId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+    "tourType": "RESORT",
+    "name": "Cancun Beach Escape",
+    "destination": "Cancun, Mexico",
+    "tourImageUrl": "https://picsum.photos/seed/cancun-beach-cover/1200/800",
+    "freeCancellation": "2026-06-28",
+    "tourEndDate": "2026-07-20",
+    "tourDetails": {
+      "date": "2026-07-03",
+      "duration": "7 days",
+      "mealPlan": "HB",
+      "guests": {
+        "adults": 1,
+        "children": 0
+      },
+      "personalDetails": [
+        {
+          "firstName": "Jane",
+          "lastName": "Smith"
+        }
+      ],
+      "totalPrice": 1090,
+      "currency": "USD",
+      "documents": 0
+    },
+    "travelAgent": {
+      "name": "Sarah Jenkins",
+      "email": "agent@travel.com",
+      "phone": "+1 555-0100",
+      "messenger": "https://m.me/travelagency-sarah"
+    },
+    "canceledBy": null,
+    "cancelReason": null,
+    "createdAt": "2026-06-18T09:00:00.000Z"
+  },
+  {
+    "id": "20000012-0000-4000-8000-000000000012",
+    "userEmail": "customer2@travel.com",
+    "customerEmail": "customer2@travel.com",
+    "state": "BOOKED",
+    "tourId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+    "tourType": "HIKE",
+    "name": "Dolomites: 7-Day Guided Hike",
+    "destination": "Dolomites Mountains, Italy",
+    "tourImageUrl": "https://picsum.photos/seed/dolomites-hike-cover/1200/800",
+    "freeCancellation": "2026-07-07",
+    "tourEndDate": "2026-07-28",
+    "tourDetails": {
+      "date": "2026-07-21",
+      "duration": "7 days",
+      "mealPlan": "FB",
+      "guests": {
+        "adults": 1,
+        "children": 0
+      },
+      "personalDetails": [
+        {
+          "firstName": "Jane",
+          "lastName": "Smith"
+        }
+      ],
+      "totalPrice": 1755,
+      "currency": "USD",
+      "documents": 0
+    },
+    "travelAgent": {
+      "name": "Marco Rossi",
+      "email": "agent2@travel.com",
+      "phone": "+39 555-0200",
+      "messenger": "https://m.me/travelagency-marco"
+    },
+    "canceledBy": null,
+    "cancelReason": null,
+    "createdAt": "2026-06-25T09:00:00.000Z"
+  }
+]

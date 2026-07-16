@@ -1,0 +1,185 @@
+[
+  {
+    "tourCardId": "c1000001-0000-4000-8000-000000000001",
+    "tourId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "status": "AVAILABLE",
+    "name": "Garden Resort & Spa",
+    "destination": "Punta Cana, Dominican Republic",
+    "tourType": "RESORT",
+    "startDate": "2026-07-10",
+    "durationDays": 7,
+    "mealPlans": [
+      "AI"
+    ],
+    "pricePerPerson": 1400,
+    "currency": "USD",
+    "availableAdults": 4,
+    "availableChildren": 2,
+    "rating": 4.5,
+    "reviewsCount": 6,
+    "imageUrl": "https://picsum.photos/seed/garden-resort-cover/1200/800"
+  },
+  {
+    "tourCardId": "c1000002-0000-4000-8000-000000000002",
+    "tourId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "status": "AVAILABLE",
+    "name": "Garden Resort & Spa",
+    "destination": "Punta Cana, Dominican Republic",
+    "tourType": "RESORT",
+    "startDate": "2026-07-24",
+    "durationDays": 7,
+    "mealPlans": [
+      "HB",
+      "AI"
+    ],
+    "pricePerPerson": 1400,
+    "currency": "USD",
+    "availableAdults": 4,
+    "availableChildren": 2,
+    "rating": 4.5,
+    "reviewsCount": 6,
+    "imageUrl": "https://picsum.photos/seed/garden-resort-cover/1200/800"
+  },
+  {
+    "tourCardId": "c1000003-0000-4000-8000-000000000003",
+    "tourId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "status": "AVAILABLE",
+    "name": "Garden Resort & Spa",
+    "destination": "Punta Cana, Dominican Republic",
+    "tourType": "RESORT",
+    "startDate": "2026-08-07",
+    "durationDays": 10,
+    "mealPlans": [
+      "AI"
+    ],
+    "pricePerPerson": 1900,
+    "currency": "USD",
+    "availableAdults": 4,
+    "availableChildren": 2,
+    "rating": 4.5,
+    "reviewsCount": 6,
+    "imageUrl": "https://picsum.photos/seed/garden-resort-cover/1200/800"
+  },
+  {
+    "tourCardId": "c1000004-0000-4000-8000-000000000004",
+    "tourId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+    "status": "AVAILABLE",
+    "name": "Cancun Beach Escape",
+    "destination": "Cancun, Mexico",
+    "tourType": "RESORT",
+    "startDate": "2026-07-12",
+    "durationDays": 7,
+    "mealPlans": [
+      "BB"
+    ],
+    "pricePerPerson": 950,
+    "currency": "USD",
+    "availableAdults": 2,
+    "availableChildren": 0,
+    "rating": 4.2,
+    "reviewsCount": 2,
+    "imageUrl": "https://picsum.photos/seed/cancun-beach-cover/1200/800"
+  },
+  {
+    "tourCardId": "c1000005-0000-4000-8000-000000000005",
+    "tourId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+    "status": "AVAILABLE",
+    "name": "Cancun Beach Escape",
+    "destination": "Cancun, Mexico",
+    "tourType": "RESORT",
+    "startDate": "2026-07-26",
+    "durationDays": 7,
+    "mealPlans": [
+      "HB",
+      "AI"
+    ],
+    "pricePerPerson": 950,
+    "currency": "USD",
+    "availableAdults": 2,
+    "availableChildren": 0,
+    "rating": 4.2,
+    "reviewsCount": 2,
+    "imageUrl": "https://picsum.photos/seed/cancun-beach-cover/1200/800"
+  },
+  {
+    "tourCardId": "c1000006-0000-4000-8000-000000000006",
+    "tourId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+    "status": "AVAILABLE",
+    "name": "Dolomites: 7-Day Guided Hike",
+    "destination": "Dolomites Mountains, Italy",
+    "tourType": "HIKE",
+    "startDate": "2026-07-07",
+    "durationDays": 7,
+    "mealPlans": [
+      "HB"
+    ],
+    "pricePerPerson": 1650,
+    "currency": "USD",
+    "availableAdults": 8,
+    "availableChildren": 0,
+    "rating": 5,
+    "reviewsCount": 1,
+    "imageUrl": "https://picsum.photos/seed/dolomites-hike-cover/1200/800"
+  },
+  {
+    "tourCardId": "c1000007-0000-4000-8000-000000000007",
+    "tourId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+    "status": "AVAILABLE",
+    "name": "Dolomites: 7-Day Guided Hike",
+    "destination": "Dolomites Mountains, Italy",
+    "tourType": "HIKE",
+    "startDate": "2026-07-21",
+    "durationDays": 7,
+    "mealPlans": [
+      "FB"
+    ],
+    "pricePerPerson": 1650,
+    "currency": "USD",
+    "availableAdults": 8,
+    "availableChildren": 0,
+    "rating": 5,
+    "reviewsCount": 1,
+    "imageUrl": "https://picsum.photos/seed/dolomites-hike-cover/1200/800"
+  },
+  {
+    "tourCardId": "c1000008-0000-4000-8000-000000000008",
+    "tourId": "d4e5f6a7-b8c9-0123-defa-234567890123",
+    "status": "AVAILABLE",
+    "name": "Caribbean Sea Cruise",
+    "destination": "Caribbean Sea",
+    "tourType": "CRUISE",
+    "startDate": "2026-07-10",
+    "durationDays": 7,
+    "mealPlans": [
+      "AI"
+    ],
+    "pricePerPerson": 2100,
+    "currency": "USD",
+    "availableAdults": 4,
+    "availableChildren": 2,
+    "rating": 4,
+    "reviewsCount": 1,
+    "imageUrl": "https://picsum.photos/seed/caribbean-cruise-cover/1200/800"
+  },
+  {
+    "tourCardId": "c1000009-0000-4000-8000-000000000009",
+    "tourId": "d4e5f6a7-b8c9-0123-defa-234567890123",
+    "status": "AVAILABLE",
+    "name": "Caribbean Sea Cruise",
+    "destination": "Caribbean Sea",
+    "tourType": "CRUISE",
+    "startDate": "2026-07-24",
+    "durationDays": 7,
+    "mealPlans": [
+      "HB",
+      "AI"
+    ],
+    "pricePerPerson": 2100,
+    "currency": "USD",
+    "availableAdults": 4,
+    "availableChildren": 2,
+    "rating": 4,
+    "reviewsCount": 1,
+    "imageUrl": "https://picsum.photos/seed/caribbean-cruise-cover/1200/800"
+  }
+]

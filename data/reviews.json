@@ -1,0 +1,85 @@
+[
+  {
+    "tourId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "reviewId": "rev-garden-001",
+    "authorName": "David Miller",
+    "createdAt": "2025-11-10",
+    "rate": 5,
+    "reviewContent": "Incredible resort — private beach and attentive staff."
+  },
+  {
+    "tourId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "reviewId": "rev-garden-002",
+    "authorName": "Sophie Turner",
+    "createdAt": "2025-12-05",
+    "rate": 5,
+    "reviewContent": "Ocean-view balcony and gourmet dining exceeded expectations."
+  },
+  {
+    "tourId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "reviewId": "rev-garden-003",
+    "authorName": "Carlos Mendez",
+    "createdAt": "2026-01-18",
+    "rate": 4,
+    "reviewContent": "Great service and food. Room felt a bit compact."
+  },
+  {
+    "tourId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "reviewId": "rev-garden-004",
+    "authorName": "Emma Johnson",
+    "createdAt": "2026-02-22",
+    "rate": 5,
+    "reviewContent": "Perfect tropical getaway with an excellent spa."
+  },
+  {
+    "tourId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "reviewId": "rev-garden-005",
+    "authorName": "Liam O'Brien",
+    "createdAt": "2026-03-14",
+    "rate": 4,
+    "reviewContent": "Lovely pools and beach. Evening shows were fun."
+  },
+  {
+    "tourId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+    "reviewId": "rev-cancun-001",
+    "authorName": "Nina Patel",
+    "createdAt": "2026-02-01",
+    "rate": 4,
+    "reviewContent": "Solid beach hotel with a great rooftop restaurant."
+  },
+  {
+    "tourId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+    "reviewId": "rev-cancun-002",
+    "authorName": "Tom Bradley",
+    "createdAt": "2026-03-20",
+    "rate": 4,
+    "reviewContent": "Snorkelling trip was a highlight. Breakfast could vary more."
+  },
+  {
+    "tourId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+    "reviewId": "rev-john-dolomites",
+    "userEmail": "customer@travel.com",
+    "authorName": "John Doe",
+    "createdAt": "2026-05-25",
+    "rate": 5,
+    "reviewContent": "Life-changing hike with knowledgeable guides."
+  },
+  {
+    "tourId": "d4e5f6a7-b8c9-0123-defa-234567890123",
+    "reviewId": "rev-john-caribbean",
+    "userEmail": "customer@travel.com",
+    "authorName": "John Doe",
+    "createdAt": "2026-05-30",
+    "rate": 4,
+    "reviewContent": "Great cruise overall. Shore excursions were well organised."
+  },
+  {
+    "tourId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "reviewId": "rev-83ac767f-e654-4dc2-a857-82aefd3203d8",
+    "userEmail": "customer@travel.com",
+    "authorName": "John Doe",
+    "createdAt": "2026-07-06",
+    "rate": 4,
+    "reviewContent": "The trip was ok but not perfect. But i like it anyway."
+  }
+]

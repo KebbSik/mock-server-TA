@@ -1,0 +1,195 @@
+[
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Garden Resort & Spa",
+    "destination": "Punta Cana, Dominican Republic",
+    "rating": 4.5,
+    "reviewCount": 6,
+    "imageUrls": [
+      "https://picsum.photos/seed/garden-resort-pool/800/600",
+      "https://picsum.photos/seed/garden-resort-beach/800/600"
+    ],
+    "summary": "Tropical beachfront resort in Punta Cana with pools, spa, and all-inclusive dining.",
+    "freeCancellationDaysBefore": 10,
+    "durations": [
+      "7 days",
+      "10 days"
+    ],
+    "accommodation": "Ocean-view rooms with private balcony.",
+    "hotelName": "Garden Resort & Spa",
+    "hotelDescription": "5-star beachfront resort with private beach access.",
+    "mealPlans": [
+      "BB",
+      "HB",
+      "FB",
+      "AI"
+    ],
+    "customDetails": {
+      "Check-in": "14:00",
+      "Wi-Fi": "Complimentary"
+    },
+    "startDates": [
+      "2026-07-10",
+      "2026-07-24",
+      "2026-08-07"
+    ],
+    "guestQuantity": {
+      "adultsMaxValue": 4,
+      "childrenMaxValue": 2,
+      "totalMaxValue": 6
+    },
+    "pricing": {
+      "currency": "USD",
+      "perPersonByDuration": {
+        "7 days": 1400,
+        "10 days": 1900
+      },
+      "mealSupplementsPerDay": {
+        "BB": 0,
+        "HB": 25,
+        "FB": 40,
+        "AI": 60
+      }
+    }
+  },
+  {
+    "id": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+    "name": "Cancun Beach Escape",
+    "destination": "Cancun, Mexico",
+    "rating": 4.2,
+    "reviewCount": 2,
+    "imageUrls": [
+      "https://picsum.photos/seed/cancun-beach-sand/800/600",
+      "https://picsum.photos/seed/cancun-beach-pool/800/600"
+    ],
+    "summary": "Modern beach hotel in Cancun with rooftop dining and reef snorkelling.",
+    "freeCancellationDaysBefore": 10,
+    "durations": [
+      "7 days"
+    ],
+    "accommodation": "Ocean-view rooms with rainfall shower.",
+    "hotelName": "Cancun Beach Escape Hotel",
+    "hotelDescription": "4-star beachfront property with infinity pool and beach club.",
+    "mealPlans": [
+      "BB",
+      "HB",
+      "AI"
+    ],
+    "customDetails": {
+      "Check-in": "15:00",
+      "Beach club": "Included"
+    },
+    "startDates": [
+      "2026-07-12",
+      "2026-07-26"
+    ],
+    "guestQuantity": {
+      "adultsMaxValue": 2,
+      "childrenMaxValue": 0,
+      "totalMaxValue": 2
+    },
+    "pricing": {
+      "currency": "USD",
+      "perPersonByDuration": {
+        "7 days": 950
+      },
+      "mealSupplementsPerDay": {
+        "BB": 0,
+        "HB": 20,
+        "AI": 45
+      }
+    }
+  },
+  {
+    "id": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+    "name": "Dolomites: 7-Day Guided Hike",
+    "destination": "Dolomites Mountains, Italy",
+    "rating": 5,
+    "reviewCount": 1,
+    "imageUrls": [
+      "https://picsum.photos/seed/dolomites-hike-cover/800/600",
+      "https://picsum.photos/seed/dolomites-hike-trail/800/600"
+    ],
+    "summary": "Guided alpine trek through the Dolomites with rifugio stays.",
+    "freeCancellationDaysBefore": 14,
+    "durations": [
+      "7 days"
+    ],
+    "accommodation": "Mountain rifugios and alpine lodges.",
+    "hotelName": "Dolomites Alpine Trek",
+    "hotelDescription": "Moderate-difficulty guided hike with expert local guides.",
+    "mealPlans": [
+      "HB",
+      "FB"
+    ],
+    "customDetails": {
+      "Difficulty": "Moderate",
+      "Group size": "8-12 hikers"
+    },
+    "startDates": [
+      "2026-07-07",
+      "2026-07-21"
+    ],
+    "guestQuantity": {
+      "adultsMaxValue": 8,
+      "childrenMaxValue": 0,
+      "totalMaxValue": 8
+    },
+    "pricing": {
+      "currency": "USD",
+      "perPersonByDuration": {
+        "7 days": 1650
+      },
+      "mealSupplementsPerDay": {
+        "HB": 0,
+        "FB": 15
+      }
+    }
+  },
+  {
+    "id": "d4e5f6a7-b8c9-0123-defa-234567890123",
+    "name": "Caribbean Sea Cruise",
+    "destination": "Caribbean Sea",
+    "rating": 4,
+    "reviewCount": 1,
+    "imageUrls": [
+      "https://picsum.photos/seed/caribbean-cruise-deck/800/600",
+      "https://picsum.photos/seed/caribbean-cruise-port/800/600"
+    ],
+    "summary": "7-night Caribbean cruise with multiple port stops and onboard entertainment.",
+    "freeCancellationDaysBefore": 10,
+    "durations": [
+      "7 days"
+    ],
+    "accommodation": "Balcony staterooms on a premium cruise liner.",
+    "hotelName": "Caribbean Sea Cruise",
+    "hotelDescription": "Mid-size cruise ship with dining venues and pool decks.",
+    "mealPlans": [
+      "HB",
+      "AI"
+    ],
+    "customDetails": {
+      "Ports": "3 island stops",
+      "Excursions": "Optional shore tours"
+    },
+    "startDates": [
+      "2026-07-10",
+      "2026-07-24"
+    ],
+    "guestQuantity": {
+      "adultsMaxValue": 4,
+      "childrenMaxValue": 2,
+      "totalMaxValue": 6
+    },
+    "pricing": {
+      "currency": "USD",
+      "perPersonByDuration": {
+        "7 days": 2100
+      },
+      "mealSupplementsPerDay": {
+        "HB": 0,
+        "AI": 35
+      }
+    }
+  }
+]

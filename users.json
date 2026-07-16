@@ -1,0 +1,32 @@
+{
+  "customer@travel.com": {
+    "password": "Password123",
+    "firstName": "John",
+    "lastName": "Doe",
+    "role": "CUSTOMER"
+  },
+  "customer2@travel.com": {
+    "password": "Password123",
+    "firstName": "Jane",
+    "lastName": "Smith",
+    "role": "CUSTOMER"
+  },
+  "agent@travel.com": {
+    "password": "Password123",
+    "firstName": "Sarah",
+    "lastName": "Jenkins",
+    "role": "TRAVEL_AGENT"
+  },
+  "agent2@travel.com": {
+    "password": "Password123",
+    "firstName": "Marco",
+    "lastName": "Rossi",
+    "role": "TRAVEL_AGENT"
+  },
+  "admin@travel.com": {
+    "password": "Password123",
+    "firstName": "Alex",
+    "lastName": "Smith",
+    "role": "ADMIN"
+  }
+}

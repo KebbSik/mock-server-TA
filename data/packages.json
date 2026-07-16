@@ -1,0 +1,65 @@
+[
+  {
+    "tourId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "startDate": "2026-07-10",
+    "durationDays": 7,
+    "totalSeats": 20,
+    "bookedSeats": 2
+  },
+  {
+    "tourId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "startDate": "2026-07-24",
+    "durationDays": 7,
+    "totalSeats": 20,
+    "bookedSeats": 0
+  },
+  {
+    "tourId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "startDate": "2026-08-07",
+    "durationDays": 10,
+    "totalSeats": 16,
+    "bookedSeats": 0
+  },
+  {
+    "tourId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+    "startDate": "2026-07-12",
+    "durationDays": 7,
+    "totalSeats": 12,
+    "bookedSeats": 1
+  },
+  {
+    "tourId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+    "startDate": "2026-07-26",
+    "durationDays": 7,
+    "totalSeats": 12,
+    "bookedSeats": 0
+  },
+  {
+    "tourId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+    "startDate": "2026-07-07",
+    "durationDays": 7,
+    "totalSeats": 16,
+    "bookedSeats": 2
+  },
+  {
+    "tourId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+    "startDate": "2026-07-21",
+    "durationDays": 7,
+    "totalSeats": 16,
+    "bookedSeats": 2
+  },
+  {
+    "tourId": "d4e5f6a7-b8c9-0123-defa-234567890123",
+    "startDate": "2026-07-10",
+    "durationDays": 7,
+    "totalSeats": 24,
+    "bookedSeats": 1
+  },
+  {
+    "tourId": "d4e5f6a7-b8c9-0123-defa-234567890123",
+    "startDate": "2026-07-24",
+    "durationDays": 7,
+    "totalSeats": 24,
+    "bookedSeats": 0
+  }
+]

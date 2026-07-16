@@ -1,0 +1,18 @@
+{
+  "20000001-0000-4000-8000-000000000001": {
+    "passport-0": [
+      {
+        "id": "doc-john-passport",
+        "name": "john-doe-passport.pdf",
+        "sizeBytes": 245760
+      }
+    ],
+    "payment-confirmation": [
+      {
+        "id": "doc-payment-receipt",
+        "name": "garden-resort-payment.pdf",
+        "sizeBytes": 98304
+      }
+    ]
+  }
+}
