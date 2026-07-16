@@ -6,7 +6,7 @@ const { registerTourRoutes } = require('./tours-api');
 const { registerBookingRoutes } = require('./bookings-api');
 
 const app = express();
-const PORT = 8080;
+const PORT = process.env.PORT || 8080;
 const API_PREFIX = '/api/v1';
 const DB_PATH = path.join(__dirname, 'users.json');
 
@@ -212,7 +212,8 @@ registerBookingRoutes(app, API_PREFIX);
 // --------------------------------------------------------------------------
 // 4. SERVER STARTUP
 // --------------------------------------------------------------------------
-app.listen(PORT, (error) => {
+
+app.listen(PORT, '0.0.0.0', (error) => {
   if (error) {
     console.error('Failed to start mock server:', error);
     process.exit(1);
